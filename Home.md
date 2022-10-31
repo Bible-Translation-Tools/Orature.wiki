@@ -30,7 +30,7 @@ To get started, click on the "Record Chapter" button, to be brought to the recor
 
 <p float="left">
   <img src="https://raw.githubusercontent.com/jsarabia/orature-screenshots/main/Narration.png" height="350" />
-  <img src="https://raw.githubusercontent.com/jsarabia/orature-screenshots/main/Recording%20Page.png" width="48%" /> 
+  <img src="https://raw.githubusercontent.com/OpThomasPrime1/Github-images/main/Screenshot%202022-10-26%20103545.png" width="48%" /> 
 </p>
 
 Once you have made a chapter recording, an audio player will now appear on the chapter page corresponding to the **Selected Take.** The **Selected Take** is always the most recently interacted with recording. To Select another take, click on the "View Takes" button at the bottom left. This will take you to a page displaying the chapter text and all recorded takes. To select a different take, press the button with the Up Arrow icon.
