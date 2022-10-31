@@ -57,7 +57,7 @@ To get started with a verse by verse translation, click on "Begin Translation." 
 
 When ready to record, the "Record" button will take you to the recording page, where both Source Text and Audio will still be available. On completing a recording, the "Continue" button will return you to the Verse page. A new take card will be created and automatically selected. More takes can be recorded, or you can navigate to the next recording. To return to the Chapter page, click on the Chapter breadcrumb at the top of the navigation bar.
 
-Once a verse has been recorded for all verses, the "Compile" button will be available to compile all selected verses into a chapter recording. To quickly replace a take of a verse, you can expand a verse and select an alternate take with the Up Arrrow button. Compile will then create a new chapter using the replaced verse take. Or, in case you forget to Compile, exporting the project (covered in the *Export Options* section) will automatically compile the verse takes you selected
+Once a verse has been recorded for all verses, the "Compile" button will be available to compile all selected verses into a chapter recording. To quickly replace a take of a verse, you can expand a verse and select an alternate take with the Up Arrrow button. Compile will then create a new chapter using the replaced verse take. Or, in case you forget to Compile, exporting the project (covered in the **Export Options** section) will automatically compile the verse takes you selected
 
 <p float="left">
   <img src="https://raw.githubusercontent.com/jsarabia/orature-screenshots/main/Compile%20Available.png" height="350" />
