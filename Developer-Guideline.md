@@ -1,0 +1,1 @@
+- For sub-view components with complex UI elements, it is highly recommended to use View instead of Fragment to avoid potential memory leaks.
