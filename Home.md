@@ -1,4 +1,5 @@
 # Getting Started
+_This documentation only applies to Orature 1_
 
 ### Creating a Translation or Narration
 
